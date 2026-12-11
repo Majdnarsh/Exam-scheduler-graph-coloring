@@ -1,0 +1,74 @@
+[
+  {
+    "code": "CENG300",
+    "name": "Data Structures & Algorithms",
+    "credits": 3,
+    "instructor": "Dr. Haddad"
+  },
+  {
+    "code": "CENG310",
+    "name": "Database Systems",
+    "credits": 3,
+    "instructor": "Dr. Khoury"
+  },
+  {
+    "code": "CENG320",
+    "name": "Computer Architecture",
+    "credits": 3,
+    "instructor": "Dr. Saad"
+  },
+  {
+    "code": "CENG330",
+    "name": "Operating Systems",
+    "credits": 3,
+    "instructor": "Dr. Nassar"
+  },
+  {
+    "code": "CENG340",
+    "name": "Computer Networks",
+    "credits": 3,
+    "instructor": "Dr. Fares"
+  },
+  {
+    "code": "CENG350",
+    "name": "Software Engineering",
+    "credits": 3,
+    "instructor": "Dr. Aoun"
+  },
+  {
+    "code": "CENG360",
+    "name": "Microprocessors",
+    "credits": 3,
+    "instructor": "Dr. Saad"
+  },
+  {
+    "code": "CENG370",
+    "name": "Signals & Systems",
+    "credits": 3,
+    "instructor": "Dr. Rizk"
+  },
+  {
+    "code": "MATH270",
+    "name": "Linear Algebra",
+    "credits": 3,
+    "instructor": "Dr. Daher"
+  },
+  {
+    "code": "MATH280",
+    "name": "Probability & Statistics",
+    "credits": 3,
+    "instructor": "Dr. Daher"
+  },
+  {
+    "code": "ENGL201",
+    "name": "Technical Writing",
+    "credits": 2,
+    "instructor": "Ms. Karam"
+  },
+  {
+    "code": "PHYS210",
+    "name": "Physics II",
+    "credits": 3,
+    "instructor": "Dr. Hayek"
+  }
+]

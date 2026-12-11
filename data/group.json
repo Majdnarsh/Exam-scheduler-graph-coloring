@@ -1,0 +1,59 @@
+{
+  "members": [
+    "S101",
+    "S102",
+    "S103"
+  ],
+  "universitySchedule": [
+    {
+      "courseCode": "CENG300",
+      "date": "2027-01-11",
+      "time": "08:00-10:00"
+    },
+    {
+      "courseCode": "MATH270",
+      "date": "2027-01-11",
+      "time": "14:00-16:00"
+    },
+    {
+      "courseCode": "CENG310",
+      "date": "2027-01-12",
+      "time": "11:00-13:00"
+    },
+    {
+      "courseCode": "CENG340",
+      "date": "2027-01-13",
+      "time": "08:00-10:00"
+    },
+    {
+      "courseCode": "CENG330",
+      "date": "2027-01-13",
+      "time": "11:00-13:00"
+    },
+    {
+      "courseCode": "CENG320",
+      "date": "2027-01-14",
+      "time": "08:00-10:00"
+    },
+    {
+      "courseCode": "CENG370",
+      "date": "2027-01-15",
+      "time": "14:00-16:00"
+    },
+    {
+      "courseCode": "MATH280",
+      "date": "2027-01-16",
+      "time": "08:00-10:00"
+    },
+    {
+      "courseCode": "CENG360",
+      "date": "2027-01-18",
+      "time": "11:00-13:00"
+    },
+    {
+      "courseCode": "ENGL201",
+      "date": "2027-01-19",
+      "time": "08:00-10:00"
+    }
+  ]
+}

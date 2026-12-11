@@ -1,0 +1,9 @@
+build/
+x64/
+.vs/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.user
+ExamScheduler

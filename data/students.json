@@ -1,0 +1,132 @@
+[
+  {
+    "id": "S101",
+    "name": "Group Member 1",
+    "major": "Computer Engineering",
+    "courses": [
+      "CENG300",
+      "CENG310",
+      "CENG320",
+      "MATH280",
+      "ENGL201"
+    ]
+  },
+  {
+    "id": "S102",
+    "name": "Group Member 2",
+    "major": "Computer Engineering",
+    "courses": [
+      "CENG300",
+      "CENG310",
+      "CENG330",
+      "MATH270",
+      "CENG370"
+    ]
+  },
+  {
+    "id": "S103",
+    "name": "Group Member 3",
+    "major": "Computer Engineering",
+    "courses": [
+      "CENG310",
+      "CENG320",
+      "CENG340",
+      "MATH280",
+      "CENG360"
+    ]
+  },
+  {
+    "id": "S201",
+    "name": "Ali Hassan",
+    "major": "Computer Engineering",
+    "courses": [
+      "CENG330",
+      "CENG340",
+      "CENG350",
+      "MATH280"
+    ]
+  },
+  {
+    "id": "S202",
+    "name": "Maya Khoury",
+    "major": "Computer Science",
+    "courses": [
+      "CENG300",
+      "CENG350",
+      "MATH270",
+      "PHYS210"
+    ]
+  },
+  {
+    "id": "S203",
+    "name": "Karim Haddad",
+    "major": "Computer Engineering",
+    "courses": [
+      "CENG320",
+      "CENG360",
+      "CENG370",
+      "PHYS210"
+    ]
+  },
+  {
+    "id": "S204",
+    "name": "Lea Saliba",
+    "major": "Communications Eng.",
+    "courses": [
+      "CENG340",
+      "CENG370",
+      "MATH270",
+      "ENGL201"
+    ]
+  },
+  {
+    "id": "S205",
+    "name": "Omar Itani",
+    "major": "Computer Science",
+    "courses": [
+      "CENG310",
+      "CENG350",
+      "ENGL201"
+    ]
+  },
+  {
+    "id": "S206",
+    "name": "Nour Abboud",
+    "major": "Computer Engineering",
+    "courses": [
+      "CENG330",
+      "CENG360",
+      "MATH280"
+    ]
+  },
+  {
+    "id": "S207",
+    "name": "Rami Zein",
+    "major": "Electrical Eng.",
+    "courses": [
+      "CENG320",
+      "PHYS210",
+      "MATH270"
+    ]
+  },
+  {
+    "id": "S208",
+    "name": "Sara Mansour",
+    "major": "Computer Science",
+    "courses": [
+      "CENG300",
+      "CENG340",
+      "ENGL201"
+    ]
+  },
+  {
+    "id": "S209",
+    "name": "Hadi Chami",
+    "major": "Computer Engineering",
+    "courses": [
+      "CENG350",
+      "CENG370",
+      "MATH280"
+    ]
+  }
+]

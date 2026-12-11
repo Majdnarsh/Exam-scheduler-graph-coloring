@@ -1,0 +1,86 @@
+[
+  {
+    "id": "EX-CENG300",
+    "courseCode": "CENG300",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-CENG310",
+    "courseCode": "CENG310",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-CENG320",
+    "courseCode": "CENG320",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-CENG330",
+    "courseCode": "CENG330",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-CENG340",
+    "courseCode": "CENG340",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-CENG350",
+    "courseCode": "CENG350",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-CENG360",
+    "courseCode": "CENG360",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-CENG370",
+    "courseCode": "CENG370",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-MATH270",
+    "courseCode": "MATH270",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-MATH280",
+    "courseCode": "MATH280",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-ENGL201",
+    "courseCode": "ENGL201",
+    "duration": 90,
+    "type": "Final",
+    "slot": -1
+  },
+  {
+    "id": "EX-PHYS210",
+    "courseCode": "PHYS210",
+    "duration": 120,
+    "type": "Final",
+    "slot": -1
+  }
+]
